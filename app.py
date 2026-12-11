@@ -1,4 +1,4 @@
 def greet():
-     return "Hello from github actions!"
+     return "My second github action!"
 print(greet())
 
